@@ -1,0 +1,6 @@
+{
+  "name": "EWS Harga Pangan — Generator Laporan Early Detection",
+  "description": "Aplikasi input data harga pangan dan HET/HAP untuk menghasilkan laporan Early Detection Harga Pangan (EWS) lengkap beserta grafik zona stabilitas harga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
